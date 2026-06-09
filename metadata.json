@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SBX",
+  "description": "SkillsBridgeExchange (SBX) connects university students with tech companies through paid tasks, internships, and skill-based opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
